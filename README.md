@@ -4,7 +4,7 @@
 
 [![Download Latest APK](https://img.shields.io/github/v/release/rajwalgautam/water-tracker-release?label=Download%20Latest%20APK&style=for-the-badge&logo=android&color=2196F3)](https://github.com/rajwalgautam/water-tracker-release/releases/latest)
 
-> This repository hosts the APK releases for Waterfall. Every merge to `main` in the source repository automatically builds and publishes a new release here.
+> This repository hosts the APK releases for Waterfall. Every new release created in the source repository automatically builds and publishes a new APK here.
 
 <p align="center">
   <img src="screenshots/today.png" alt="Today screen" width="300"/>
