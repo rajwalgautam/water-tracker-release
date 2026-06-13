@@ -17,12 +17,16 @@
 ## Features
 
 - **Personalized daily goal** — calculated from your weight and activity level (sedentary / light / active / heavy), or set manually
-- **8 drink types** with individual hydration effectiveness ratings (Water 100%, Tea 90%, Coffee 80%, Soda 70%, etc.) — ratings are fully customizable in Settings
-- **Reorderable drink carousel** — drag drinks into the order you use most
-- **Streak counter** — tracks consecutive days you hit your goal
+- **12 drink types** with individual hydration effectiveness ratings (Water 100%, Tea 90%, Coffee 80%, Soda 70%, Beer 25%, Wine −50%, etc.) — ratings are fully customizable in Settings; negative percentages model dehydrating drinks
+- **Reorderable drink carousel** — drag drinks into the order you use most; recently-used amounts are saved per drink
+- **Four streak types** — Goal / Almost-there / Hydrated / Sip streaks; pick which one appears on Today, and the calendar shows all four
+- **Streak notifications** — toasts when a streak ticks up, plus daily end-of-day summaries (optional)
 - **Monthly calendar** — color-coded day tiles (green / amber / red) showing your history at a glance; tap any past day to view or edit its entries
+- **Analytics tab** — view your intake trends over a custom period (Week, Month, Year, or All time) with a bar chart, completion rate, best day, and drink-type breakdown
 - **Celebration** — confetti animation and haptic feedback when you first hit your daily goal
 - **Hydration reminders** — repeating notifications every 1, 2, 3, or 4 hours; reminders automatically resume after a device restart
+- **Built-in updates** — the app checks for new versions on launch and lets you download and install them in one tap
+- **Private profile** — your weight and activity level are hidden until you expand the profile card in Settings
 - **Backup & restore** — export your logs and settings as JSON and import them again
 - **ml / oz and lb / kg** — full unit toggle throughout the app
 - **Editable history** — add or delete entries for today or any past date
